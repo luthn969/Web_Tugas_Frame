@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Galeri Gambar</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;  /* horizontal center */
+      align-items: center;      /* vertical center */
+      height: 100vh;            /* penuh tinggi frame */
+      margin: 0;
+      background: #f9f9f9;
+      font-family: Arial, sans-serif;
+    }
+    .gallery {
+      text-align: center;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+    .gallery img {
+      margin: 10px;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+  <div class="gallery">
+    <h2>Galeri Gambar</h2>
+    <marquee behavior="scroll" direction="left" scrollamount="5">
+      <img src="https://i.imgur.com/0y8Ftya.jpg" alt="Foto Online" width="200">
+      <img src="https://i.imgur.com/0y8Ftya.jpg" alt="Foto Online" width="200">
+    </marquee>
+  </div>
+</body>
+</html>
